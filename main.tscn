@@ -3,9 +3,6 @@
 [ext_resource type="Script" uid="uid://blyjinqagcemg" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://croctgvx3e1fk" path="res://floating_cube.gd" id="2_h2yge"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_1bvp3"]
-radius = 0.06
-
 [sub_resource type="SphereShape3D" id="SphereShape3D_lquwl"]
 radius = 0.06
 
@@ -23,14 +20,6 @@ script = ExtResource("1_0xm2m")
 [node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=764982277]
 current = true
 near = 0.1
-
-[node name="LeftHand" type="XRNode3D" parent="XROrigin3D" unique_id=1514663752]
-tracker = &"/user/hand_tracker/left"
-
-[node name="HandArea" type="Area3D" parent="XROrigin3D/LeftHand" unique_id=831559397]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="XROrigin3D/LeftHand/HandArea" unique_id=2116239888]
-shape = SubResource("SphereShape3D_1bvp3")
 
 [node name="RightHand" type="XRNode3D" parent="XROrigin3D" unique_id=1250374739]
 tracker = &"/user/hand_tracker/right"
@@ -51,7 +40,7 @@ mesh = SubResource("BoxMesh_7mycd")
 shape = SubResource("BoxShape3D_272bh")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=75400901]
-transform = Transform3D(0.8660254, -0.38302222, 0.32139382, 0, 0.64278764, 0.76604444, -0.5, -0.66341394, 0.5566704, 0, 0, 0)
+transform = Transform3D(0.8660254, -0.38302225, 0.32139385, 0, 0.64278764, 0.76604444, -0.5, -0.66341394, 0.5566704, 0, 0, 0)
 
 [connection signal="area_entered" from="FloatingCube" to="FloatingCube" method="_on_area_entered"]
 [connection signal="area_exited" from="FloatingCube" to="FloatingCube" method="_on_area_exited"]
